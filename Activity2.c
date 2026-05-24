@@ -1,7 +1,7 @@
 #include<stdio.h>
 #include<string.h>
 
-#define size 10
+#define size 5
 
 struct node{
     char name[50];
@@ -36,7 +36,8 @@ void binarySearch(char fValue[], struct node directory[]) {
 
         if(strcmp(directory[mid].name, fValue) == 0) {
 
-            printf("Index is: %d\n", mid);
+            printf("NAME: %s",directory[mid].name);
+            printf("Contect Number: %d",directory[mid].contactNumber);
             return;
         }
         else if(strcmp(directory[mid].name, fValue) < 0) {
